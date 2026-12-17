@@ -1,0 +1,186 @@
+{
+  "records": [
+    {
+      "date": "2026-12-04",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": false,
+        "hips": false
+      },
+      "breaks_done": 3,
+      "breaks_goal": 6,
+      "sitting_minutes": 520,
+      "discomfort": 6
+    },
+    {
+      "date": "2026-12-05",
+      "checks": {
+        "neck": true,
+        "shoulders": false,
+        "back": true,
+        "hips": false
+      },
+      "breaks_done": 4,
+      "breaks_goal": 6,
+      "sitting_minutes": 505,
+      "discomfort": 6
+    },
+    {
+      "date": "2026-12-06",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": false
+      },
+      "breaks_done": 4,
+      "breaks_goal": 6,
+      "sitting_minutes": 490,
+      "discomfort": 5
+    },
+    {
+      "date": "2026-12-07",
+      "checks": {
+        "neck": false,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 5,
+      "breaks_goal": 6,
+      "sitting_minutes": 470,
+      "discomfort": 5
+    },
+    {
+      "date": "2026-12-08",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": false
+      },
+      "breaks_done": 5,
+      "breaks_goal": 6,
+      "sitting_minutes": 480,
+      "discomfort": 5
+    },
+    {
+      "date": "2026-12-09",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 6,
+      "breaks_goal": 6,
+      "sitting_minutes": 455,
+      "discomfort": 4
+    },
+    {
+      "date": "2026-12-10",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": false,
+        "hips": true
+      },
+      "breaks_done": 5,
+      "breaks_goal": 6,
+      "sitting_minutes": 465,
+      "discomfort": 4
+    },
+    {
+      "date": "2026-12-11",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 6,
+      "breaks_goal": 6,
+      "sitting_minutes": 440,
+      "discomfort": 4
+    },
+    {
+      "date": "2026-12-12",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": false
+      },
+      "breaks_done": 6,
+      "breaks_goal": 6,
+      "sitting_minutes": 450,
+      "discomfort": 3
+    },
+    {
+      "date": "2026-12-13",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 7,
+      "breaks_goal": 6,
+      "sitting_minutes": 425,
+      "discomfort": 3
+    },
+    {
+      "date": "2026-12-14",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 6,
+      "breaks_goal": 6,
+      "sitting_minutes": 430,
+      "discomfort": 3
+    },
+    {
+      "date": "2026-12-15",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 6,
+      "breaks_goal": 6,
+      "sitting_minutes": 415,
+      "discomfort": 2
+    },
+    {
+      "date": "2026-12-16",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 7,
+      "breaks_goal": 6,
+      "sitting_minutes": 410,
+      "discomfort": 2
+    },
+    {
+      "date": "2026-12-17",
+      "checks": {
+        "neck": true,
+        "shoulders": true,
+        "back": true,
+        "hips": true
+      },
+      "breaks_done": 6,
+      "breaks_goal": 6,
+      "sitting_minutes": 400,
+      "discomfort": 2
+    }
+  ]
+}
